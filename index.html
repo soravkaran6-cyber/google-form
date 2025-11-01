@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #9face6);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+    }
+    .gender {
+      margin-bottom: 15px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #6C63FF;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #574b90;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Registration Form</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" placeholder="Enter your full name">
+
+      <label>Roll Number:</label>
+      <input type="text" placeholder="Enter your roll number">
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email">
+
+      <label>Phone Number:</label>
+      <input type="tel" placeholder="Enter your phone number">
+
+      <label>Date of Birth:</label>
+      <input type="date">
+
+      <label>Class / Section:</label>
+      <select>
+        <option>BCA - 1st Year</option>
+        <option>BCA - 2nd Year</option>
+        <option>BCA - 3rd Year</option>
+      </select>
+
+      <label>Gender:</label>
+      <div class="gender">
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+      </div>
+
+      <label>Select Subjects:</label>
+      <select multiple>
+        <option>Math</option>
+        <option>Science</option>
+        <option>Computer</option>
+      </select>
+
+      <label>Address:</label>
+      <textarea rows="3" placeholder="Enter your address"></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>
